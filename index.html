@@ -250,7 +250,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     padding: 1.5rem; box-shadow: 0 8px 24px rgba(0,0,0,0.06);
     display: flex; flex-direction: column; gap: 10px; text-align: left;
   }
-  .form-card input { border: 1px solid var(--border); border-radius: 8px; padding: 12px; font-size: 14px; font-family: var(--font-body); min-height: 44px; }
+  .form-card > div { display: flex; flex-direction: column; gap: 4px; }
+  .form-card input { width: 100%; box-sizing: border-box; border: 1px solid var(--border); border-radius: 8px; padding: 12px; font-size: 16px; font-family: var(--font-body); min-height: 44px; }
   .form-card label { font-size: 12px; color: var(--ink-soft); }
 
   footer { padding: 2rem clamp(1rem, 4vw, 2.5rem) 3rem; font-size: 12px; color: var(--ink-soft); line-height: 1.7; border-top: 1px solid var(--border); margin-top: 1rem; }
@@ -431,6 +432,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </section>
 
     <section id="tratamos">
+      <span id="/2"></span>
       <div class="section-head">
         <p class="eyebrow">Especialidades</p>
         <h2>O que tratamos</h2>
@@ -470,7 +472,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
     </section>
 
-        <section>
+        <section id="/4">
       <div class="section-head">
         <p class="eyebrow">Conheça o espaço</p>
         <h2>Onde o atendimento acontece</h2>
@@ -485,7 +487,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
     </section>
 
-    <section>
+    <section id="/3">
       <div class="section-head">
         <p class="eyebrow">Resultados</p>
         <h2>Casos tratados</h2>
@@ -580,7 +582,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <a class="cta-btn" href="https://wa.me/554792476150?text=Ol%C3%A1!%20Vim%20pelo%20Google%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o%20para%20unha%20encravada." target="_blank" rel="noopener" data-gtm="cta_midpage_whatsapp">Quero agendar minha avaliação</a>
     </section>
 
-    <section>
+    <section id="/6">
       <div class="section-head">
         <p class="eyebrow">Dúvidas comuns</p>
         <h2>Antes de agendar</h2>
@@ -599,7 +601,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
     </section>
 
-    <section class="final-cta">
+    <section id="/1" class="final-cta">
       <p class="eyebrow">Chega de adiar</p>
       <h2>Agende sua avaliação gratuita em Porto Belo</h2>
       <p>Pacientes de Itapema, Meia Praia, Bombas e Bombinhas também são atendidos aqui na clínica do Perequê.</p>
