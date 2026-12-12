@@ -273,6 +273,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .fab-wa.on { opacity: 1; transform: translateY(0); pointer-events: auto; }
   .fab-wa svg { width: 20px; height: 20px; fill: #0B3B1E; }
   @media (max-width: 500px) { .fab-wa span { display: none; } .fab-wa { padding: 14px; } }
+  .quem { display: none; }
+  @media (max-width: 760px) {
+    .quem { display: flex; align-items: center; gap: 12px; margin: 0 0 0.9rem; }
+    .quem img { width: 56px; height: 56px; border-radius: 50%; display: block; }
+    .quem strong { display: block; font-size: 15px; line-height: 1.3; }
+    .quem span { display: block; font-size: 13px; color: var(--ink-soft); }
+    .hero .eyebrow { display: none; }
+  }
 </style>
 <script type="application/ld+json">
 {
@@ -385,6 +393,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <main>
     <section class="hero" style="padding-top: 1.5rem;">
       <div>
+        <div class="quem">
+          <img src="retrato-gislaine-mini.jpeg" width="56" height="56" alt="">
+          <div><strong>Gislaine Neuberger</strong><span>Podóloga · Perequê, Porto Belo</span></div>
+        </div>
         <p class="eyebrow">Podologia clínica · Perequê, Porto Belo</p>
         <h1>Podóloga em Porto Belo para pacientes de Itapema, com <em>avaliação gratuita</em> para unha encravada</h1>
         <p class="hero-sub">O medo costuma ser pior que o procedimento em si. Atendimento em ambiente seguro e higienizado, pensado pro seu conforto. Atendo pacientes de Porto Belo, Itapema, Meia Praia, Bombas e Bombinhas.</p>
